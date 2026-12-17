@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lehan Nalagamage portfolio</title>
+<meta name="claude:search" content="A personal engineering portfolio for an aerospace engineering student. It features an autonomous ball-collecting robot built for a design and build competition, with photos and a spec sheet, with CAD renders, a detail drawing and a spec sheet, followed by university projects in composites, propulsion, aerodynamics, project planning and energy with links to GitHub, a skills list and a CAD certification. Clean white page with plywood and bright yellow accents, like a student project showcase or CV website.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121110);--ink:light-dark(#141414,#f2efe9);--mute:light-dark(#5c5852,#a8a39a);--ply:light-dark(#efe2cc,#2a241b);--line:light-dark(#e4ddd2,#2e2a25);--y:#ffc414;--yi:#141414}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Archivo,Inter,sans-serif;line-height:1.05;margin:0}
+a{color:inherit}
+img{max-width:100%;display:block}
+.band{padding-block:clamp(36px,5vw,80px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin-inline:auto}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px max(5vw,16px);max-width:none}
+nav b{font-family:Archivo,sans-serif;font-weight:800;font-size:17px}
+nav div{display:flex;gap:4px;flex-wrap:wrap}
+nav a{text-decoration:none;font-size:15px;padding:10px 12px;border-radius:8px;color:var(--mute)}
+nav a:hover,nav a:focus-visible{color:var(--ink);background:var(--ply)}
+</style>
+<nav><div class="wrap"><b>Lehan Nalagamage</b><div><a href="#robot">Robot</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="https://github.com/lehannalagamage">GitHub</a></div></div></nav>
+
+<style>
+.hero{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,4vw,64px);align-items:center}
+.hero h1{font-size:clamp(40px,6vw,64px);font-weight:800;letter-spacing:-.02em}
+.hero p{font-size:clamp(17px,1.6vw,19px);color:var(--mute);max-width:34em;margin:20px 0 0}
+.hero .tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px}
+.tag{font-size:14px;padding:6px 12px;border-radius:999px;background:var(--ply)}
+.cta{display:inline-flex;align-items:center;gap:10px;margin-top:28px;background:var(--y);color:var(--yi);font-weight:600;text-decoration:none;padding:13px 20px;border-radius:10px}
+.cta:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.shot{position:relative;border-radius:18px;overflow:hidden;background:var(--ply)}
+.shot img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.shot span{position:absolute;left:14px;bottom:14px;background:var(--y);color:var(--yi);font-size:14px;font-weight:600;padding:6px 12px;border-radius:8px}
+@media(max-width:760px){.hero{grid-template-columns:1fr}.shot{order:-1}}
+</style>
+<header class="band"><div class="wrap hero">
+<div>
+<h1>Lehan Nalagamage</h1>
+<p>Final-year aerospace engineering student at Monash University, with a minor in renewable energy engineering. I like projects where you design something, build it and then test whether it actually works.</p>
+<div class="tags"><span class="tag">SOLIDWORKS certified</span><span class="tag">Composites testing</span><span class="tag">MATLAB modelling</span><span class="tag">Renewable energy</span></div>
+<a class="cta" href="#robot">See the robot build</a>
+</div>
+<div class="shot"><img src="img/robot-top.jpg" alt="Top-down view of the autonomous robot: plywood chassis with an Arduino Mega, motor driver boards, a LiPo battery in a fireproof bag and a row of rubber collector flaps, with hand-marked dimensions"><span>Warman robot, 2025</span></div>
+</div></header>
+
+<style>
+#robot{background:var(--ply)}
+.feat{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(24px,4vw,56px);align-items:start;margin-top:28px}
+.sec-head h2{font-size:clamp(32px,4.4vw,48px);font-weight:800;letter-spacing:-.015em}
+.sec-head p{color:var(--mute);margin:12px 0 0;max-width:40em;font-size:17px}
+.gal{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;border-radius:16px;scrollbar-width:none}
+.gal::-webkit-scrollbar{display:none}
+.gal figure{flex:0 0 100%;margin:0;scroll-snap-align:start}
+.gal img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:16px;background:var(--bg)}
+.gal figcaption{font-size:14px;color:var(--mute);margin-top:8px}
+.galnav{display:flex;gap:8px;margin-top:12px;align-items:center}
+.galnav button{width:44px;height:44px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font-size:18px;cursor:pointer}
+.galnav button:focus-visible{outline:3px solid var(--y);outline-offset:2px}
+.galnav small{color:var(--mute);font-size:14px;margin-left:6px}
+.role{background:var(--bg);border-radius:16px;padding:22px}
+.role h3{font-size:20px;margin-bottom:10px}
+.role p{margin:0 0 6px}
+.specs{margin:20px 0 0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:0}
+.specs dt,.specs dd{padding:10px 0;border-top:1px solid var(--line);margin:0}
+.specs dt{color:var(--mute);font-size:15px;padding-right:20px}
+.specs dd{font-weight:500}
+.gh{display:inline-block;margin-top:14px;padding:10px 0;font-weight:600;text-decoration-thickness:2px;text-underline-offset:4px;text-decoration-color:var(--y)}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:36px}
+.step{background:var(--bg);border-radius:14px;padding:16px}
+.step b{display:block;font-family:Archivo,sans-serif;font-size:18px}
+.step span{font-size:14px;color:var(--mute)}
+.step.go{background:var(--y);color:var(--yi)}.step.go span{color:#3d3a33}
+@media(max-width:860px){.feat{grid-template-columns:1fr}}
+@media(max-width:560px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section id="robot" class="band"><div class="wrap">
+<div class="sec-head"><h2>Autonomous ball-collecting robot</h2>
+<p>Built for the 2025 Warman Design and Build Competition in MEC2402 Design Methods. The robot starts inside a 400 mm cube, then has 120 seconds to find three balls, cross a tilting seesaw and drop them into a bunker, with no one touching it.</p></div>
+<div class="feat">
+<div>
+<div class="gal" id="gal" tabindex="0" aria-label="Robot photos">
+<figure><img src="img/cad-setup.jpg" alt="SOLIDWORKS render of the robot at the start position, brush at the front and three balls on the track"><figcaption>The team's SOLIDWORKS model at the start position.</figcaption></figure>
+<figure><img src="img/robot-front.jpg" alt="Front of the robot: plywood body, mecanum wheels at each corner and a pink drive gear on the side, with dimensions marked in centimetres"><figcaption>The finished robot. Hand-marked dimensions are in centimetres.</figcaption></figure>
+<figure><img src="img/detail-drawing-frame-brush-mount.jpg" alt="SOLIDWORKS detail drawing of the 320 by 200 mm wooden frame and the side plate that mounts the brush"><figcaption>My detail drawing: the frame and brush mount.</figcaption></figure>
+<figure><img src="img/robot-side.jpg" alt="Side of the robot showing the rubber collector flaps, the pivot arm with a steel plate, mecanum wheels and the LiPo battery on top"><figcaption>Side view: collector flaps, pivot arm and mecanum wheels.</figcaption></figure>
+<figure><img src="img/robot-top.jpg" alt="Top-down view of the robot electronics: Arduino Mega, driver boards and fused battery lead"><figcaption>Top view: Arduino Mega, driver boards and the fused LiPo lead.</figcaption></figure>
+</div>
+<div class="galnav"><button id="prev" aria-label="Previous photo">&larr;</button><button id="next" aria-label="Next photo">&rarr;</button><small id="count">1 of 5</small></div>
+</div>
+<div class="role">
+<h3>What I did</h3>
+<p>Designed the robot's wooden frame and brush mount in SOLIDWORKS, and worked on the preliminary design submission, in a team of five.</p>
+<dl class="specs">
+<dt>Drive</dt><dd>Four mecanum wheels with vector control, so it can slide sideways past the seesaw</dd>
+<dt>Collector</dt><dd>Five-arm rotating brush, rubber cores with foam tips</dd>
+<dt>Control</dt><dd>Arduino Mega with a relay and driver boards</dd>
+<dt>Power</dt><dd>LiPo battery with an inline fuse</dd>
+<dt>Frame</dt><dd>320 x 200 mm, inside the 400 mm start cube</dd>
+<dt>Result</dt><dd>Collected all three balls but got stuck at the seesaw gap. Scored 45 of 240.</dd>
+</dl>
+<a class="gh" href="https://github.com/lehannalagamage/warman-seesaw-robot">Full write-up on GitHub &rarr;</a>
+</div>
+</div>
+<div class="steps">
+<div class="step"><b>Collect</b><span>Three balls on a random 3 x 3 grid</span></div>
+<div class="step"><b>Cross</b><span>Over a tilting MDF seesaw</span></div>
+<div class="step"><b>Deposit</b><span>Into a 440 mm bunker</span></div>
+<div class="step go"><b>Park</b><span>In the end zone within 120 s</span></div>
+</div>
+</div></section>
+
+<style>
+.plist{margin-top:28px;border-top:2px solid var(--ink)}
+.proj{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,6fr) minmax(0,3fr);gap:clamp(16px,3vw,40px);padding:24px 0;border-bottom:1px solid var(--line)}
+.proj h3{font-size:clamp(20px,2vw,24px);font-weight:700}
+.proj .unit{display:block;color:var(--mute);font-size:14px;margin-top:6px}
+.proj p{margin:0}
+.proj .tags{display:flex;flex-wrap:wrap;gap:6px;align-content:start}
+.proj .tag{font-size:13px}
+@media(max-width:760px){.proj{grid-template-columns:1fr;gap:10px}}
+</style>
+<section id="projects" class="band"><div class="wrap">
+<div class="sec-head"><h2>University projects</h2><p>Coursework from my aerospace degree and renewable energy minor at Monash.</p></div>
+<div class="plist" id="plist"></div>
+</div></section>
+
+<style>
+#skills{background:var(--y);color:var(--yi)}
+#skills .sec-head p{color:#3d3a33}
+.sk{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:28px;margin-top:32px}
+.sk h3{font-size:19px;margin-bottom:10px}
+.sk ul{margin:0;padding:0;list-style:none}
+.sk li{padding:7px 0;border-top:1px solid rgba(20,20,20,.18)}
+.cert{display:flex;flex-wrap:wrap;gap:12px 32px;align-items:baseline;margin-top:40px;padding-top:24px;border-top:2px solid var(--yi)}
+.cert b{font-family:Archivo,sans-serif;font-size:clamp(20px,2.2vw,26px)}
+.cert span{color:#3d3a33}
+</style>
+<section id="skills" class="band"><div class="wrap">
+<div class="sec-head"><h2>Skills</h2><p>What I can bring to a lab, a workshop or a modelling project.</p></div>
+<div class="sk" id="sk"></div>
+<div class="cert"><b>SOLIDWORKS CAD Design Associate (CSWA)</b><span>Dassault Syst&egrave;mes &middot; Credential ID C-NATCLWY3SF</span></div>
+</div></section>
+
+<style>
+#contact{background:var(--ink);color:var(--bg)}
+#contact h2{font-size:clamp(32px,4.4vw,48px);font-weight:800}
+#contact p{margin:14px 0 0;opacity:.8;max-width:36em}
+.mail{display:inline-block;margin-top:24px;font-family:Archivo,sans-serif;font-weight:700;font-size:clamp(20px,3vw,30px);color:var(--y);text-decoration:none;overflow-wrap:anywhere}
+.mail:hover{text-decoration:underline}
+footer{font-size:14px;opacity:.6;margin-top:48px}
+</style>
+<section id="contact" class="band"><div class="wrap">
+<h2>Get in touch</h2>
+<p>I'm applying for final year projects in composite durability, renewable energy and design. Happy to talk through any of this work.</p>
+<a class="mail" href="mailto:lehannalagamage@gmail.com">lehannalagamage@gmail.com</a>
+<p><a href="https://github.com/lehannalagamage" style="color:var(--y)">github.com/lehannalagamage</a></p>
+<footer>Lehan Nalagamage &middot; Clayton, Victoria</footer>
+</div></section>
+
+<script>
+{
+const projects=[
+ {t:'Composite laminate flexural testing',u:'MAE3411 Aerospace Structural Mechanics · 2026',d:'Tested an angle-ply composite laminate in three-point bending, then compared the measured stiffness with classical laminate theory and an Abaqus shell model, and worked out why they differed.',g:['Mechanical testing','Laminate theory','Abaqus FEA']},
+ {t:'Aerospace propulsion modelling',u:'MAE3405 Aerospace Propulsion · 2026',d:'Built MATLAB models of piston engine power against altitude, cruise speed, range and endurance for a Piper PA-31, designed a propeller with blade element theory, and analysed a PW4000 turbofan at cruise.',g:['MATLAB','Engine cycles','Propeller design']},
+ {t:'Boundary layer and wake analysis',u:'MAE3401 Aerodynamics 2 · 2026',d:'Processed large eddy simulation data for a NACA 0012 aerofoil to find where the boundary layer transitions, check the law of the wall and pick out vortex shedding in the wake.',g:['MATLAB','Large datasets','Spectral analysis']},
+ {t:'IoT aquaponics farm',u:'ENG4801 Professional Practice · 2026',d:'Three-milestone project plan for a sensor-controlled aquaponics farm in Melbourne\'s north: schedule, cost estimates, NPV of AUD 2.78 million at 8%, sensitivity analysis, ESG and risk. I led the time plan, contingency planning and presentation.',g:['Project planning','NPV and IRR','Gantt and critical path'],l:'https://github.com/lehannalagamage/iot-aquaponics-farm'},
+ {t:'Snowy 8.0 pumped hydro design',u:'RSE3241 Hydropower · 2025',d:'Group poster on pumped hydro in Australia\'s grid, with a concept design for a 2,000 MW scheme: 682 m gross head, six Francis turbines and an underground powerhouse.',g:['Hydraulic design','Turbine selection','NEM'],l:'https://github.com/lehannalagamage/snowy-pumped-hydro-design'},
+ {t:'Solar and battery system modelling',u:'RSE3141 Solar Energy · 2026',d:'Used an hourly load, PV and battery model to size a rooftop array and find the battery price where storage starts to pay off.',g:['Energy modelling','LCOE','Australian grid']}
+];
+const skills=[
+ {h:'Design and prototyping',i:['SOLIDWORKS (certified)','Mechanism design','Workshop fabrication','Arduino-controlled motors and servos']},
+ {h:'Testing and structures',i:['Three-point bending tests','Specimen measurement','Classical laminate theory','Thin-walled structures']},
+ {h:'Modelling and analysis',i:['MATLAB and Octave','Excel models and regression','Abaqus FEA','Data analysis and plotting']},
+ {h:'Energy systems',i:['Solar PV and battery sizing','Levelised cost of energy','Hydropower','NPV and sensitivity analysis']}
+];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+document.getElementById('plist').innerHTML=projects.map(p=>`<article class="proj"><div><h3>${esc(p.t)}</h3><span class="unit">${esc(p.u)}</span></div><div><p>${esc(p.d)}</p>${p.l?`<a class="gh" href="${esc(p.l)}">View on GitHub &rarr;</a>`:''}</div><div class="tags">${p.g.map(x=>`<span class="tag">${esc(x)}</span>`).join('')}</div></article>`).join('');
+document.getElementById('sk').innerHTML=skills.map(s=>`<div><h3>${esc(s.h)}</h3><ul>${s.i.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div>`).join('');
+const gal=document.getElementById('gal'),count=document.getElementById('count'),figs=[...gal.children];
+const at=()=>Math.round(gal.scrollLeft/Math.max(1,gal.clientWidth));
+const go=i=>{i=(i+figs.length)%figs.length;gal.scrollTo({left:figs[i].offsetLeft-gal.offsetLeft,behavior:'smooth'})};
+document.getElementById('prev').addEventListener('click',()=>go(at()-1));
+document.getElementById('next').addEventListener('click',()=>go(at()+1));
+gal.addEventListener('keydown',e=>{if(e.key==='ArrowLeft'){e.preventDefault();go(at()-1)}if(e.key==='ArrowRight'){e.preventDefault();go(at()+1)}});
+gal.addEventListener('scroll',()=>{count.textContent=`${Math.min(figs.length,at()+1)} of ${figs.length}`},{passive:true});
+}
+</script>
+</body>
+</html>
